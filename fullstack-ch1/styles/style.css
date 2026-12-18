@@ -1,0 +1,39 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+/* 確保html內容總寬度(width+border+padding)為640 */
+/* 沒套用的話 width=640(width) +2*2(border) +24*2(padding)=會超過640 */
+
+body {
+    background-color: #F4F9FD;
+    color: #3B566C;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+h1 {
+    color: #0F2C44;
+    font-size: 40px;
+    text-align: center;
+}
+
+main {
+    background-color: #E3F1FB;
+    border: 4px solid #155E93;  /* 邊框4px */
+    border-radius: 16px;
+    padding: 24px;  /* 內距24px */
+    margin: 24px;  /* 外距 */
+
+    width: 640px;
+    max-width: 100%; /* 寬度640以下就會100%呈現 */
+    margin: 24px auto;
+}
+
+a { /* 超連結a */
+  color: #0F2C44;
+  text-decoration: none;  /* 拿掉超連結下底線 */  
+}
+
+a:hover {   /* hover=滑到a變色 */
+  color: #155E93;
+}

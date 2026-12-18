@@ -1,0 +1,102 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+h1 {
+    color:brown;
+}
+
+body {
+    background-color: #FFFFFF;
+}
+
+p{   /* 預設p */
+    color:red;
+}
+
+.card p{
+    background-color:darkkhaki;
+    color: #FFFFFF;
+    height: 200px;
+    width: 80%;
+    border-radius: 20px;    /* 圓角 */
+    border: 2px solid black;     /* 外框線 */
+}
+
+p.c3 {   /* 全部p的c3 */
+    font-size: 30px;
+}
+
+div p { /* 預設div-p */
+    background-color:aquamarine;
+}
+
+div p.c3 { /* div裡全部p的c1 */
+    background-color:aqua;
+    font-weight: 700;   /* 預設粗體=400 */
+    text-align: center;    /* 置中 */
+}
+/* ========================== */
+.c1 {    /* 全部c1 */
+    background-color: #b01212;
+}
+
+div > p.c1 {    /* div-p-c1 */
+    background-color:blanchedalmond;
+}
+
+div div p.c1 { /* div-div-p-c1 */
+    background-color: #000000;
+}
+
+/* ========================== */
+
+.fixed-card p{
+    background-color:rgb(107, 189, 119);
+    color: #FFFFFF;
+    height: 50px;   /* height在父層(div)裡才可以設定100%，否則會向下無限延長 */
+    width: 600px;   /* 超出螢幕寬度時會消失 */
+    border-radius: 10px;    /* 圓角 */
+    border: 2px solid black;     /* 外框線 */
+    margin: 50 20 30 40;   /* 跟外面物件的距離(順時針-上右下左) */
+    /* margin: 10 20;    /* 跟外面物件的距離(<上下><左右>) */
+    padding: 210px;  /* 跟內容的距離 */
+    }
+
+.fluid-card p{
+    background-color:rgb(189, 107, 183);
+    color: #FFFFFF;
+    height: 50px;
+    width: 80%;
+    border-radius: 10px;    /* 圓角 */
+    border: 2px solid black;     /* 外框線 */
+}
+
+/* ========================== */
+.blk {
+  background-color: #436c89;
+  border: 1px solid #155E93;
+}
+.inl {
+  background-color: #A8D8F4;
+}
+
+/* ========================== */
+p { color: #3B566C; }                /* 元素：選所有段落 */
+.card { background-color: #E3F1FB; } /* class：選 class="card" 的元素 */
+h1, h2 { color: #0F2C44; }           /* 群組：同時選 h1 和 h2 */
+.card p { font-size: 16px; }         /* 後代：只選 .card 裡面的段落 */
+.btn:hover { background-color: #0F2C44; } /* 滑鼠移上去時的樣式 */
+
+
+.box p {          /* 會同時選到兒子和孫子...所有後代 <p> */
+  color: #155E93;
+  font-weight: 700;
+}
+.box > p {          /* 只會選到 .box 直接包住的那一個 <p> */
+  color: #155E93;
+  font-weight: 700;
+}
+/* ========================== */
+/* .card p（1 銀 1 銅）比 .card（1 銀）多 1 面銅牌，所以 .card p 贏 */
+/* .tag 和 .tag-active 都只有 1 個 class（1 面銀牌），優先級平手，寫在後面的顏色勝出 */

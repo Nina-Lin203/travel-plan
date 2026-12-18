@@ -1,0 +1,133 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F4F9FD;
+    color: #3B566C;
+    font-size: 20px;
+    line-height: 1.6;
+    margin: 0;
+    padding: 24px;
+}
+
+h1 {
+    color: #0F2C44;
+    font-size: 40px;
+    /* text-align: center; */
+}
+
+h1,
+p,
+.avatar {
+    /* h1,p,.avatar 共用同格式 */
+    margin: 0;
+    /* text-align: center; */
+}
+
+.avatar {
+    /* 左上頭像 */
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    background-color: #155E93;
+    color: #F4F9FD;
+    font-size: 40px;
+    line-height: 96px;
+    text-align: center;
+    margin: 0 auto 16px;
+}
+
+button {
+    border: 0;
+    border-radius: 999px;
+    padding: 12px 24px;
+    background-color: #155E93;
+    color: #F4F9FD;
+    font-size: 20px;
+    font-family: inherit;
+}
+
+.site-header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: space-between; /*左右對齊*/
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.name {
+    color: #0F2C44;
+}
+
+a {
+    color: #155E93;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+/*=========================== */
+/* 預設設定值 */
+.works {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.work {     /* (點.)class="works" */
+  padding: 16px;
+  background-color: #E3F1FB;
+  border-radius: 16px;
+}
+/*=========================== */
+/* 螢幕寬=768時的設定值 */
+@media (min-width: 768px) {
+  .works {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .work {
+    flex: 1 1 40%;
+  }
+}
+/*=========================== */
+/* 螢幕寬=1024時的設定值 */
+@media (min-width: 1024px) {
+  .work {
+    flex: 1 1 30%;
+  }
+}
+/*=========================== */
+
+.site-header,
+main,
+footer {
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 24px;
+}
+
+button:hover {
+  background-color: #0F2C44;
+  color: #F4F9FD;
+}
+
+.filter,
+.theme {
+  margin: 12px 0;
+  background-color: #A8D8F4;
+  color: #0F2C44;
+}
